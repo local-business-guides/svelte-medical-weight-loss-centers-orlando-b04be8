@@ -29,6 +29,9 @@
 - [Top Rated Hormone Replacement Therapy Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando-b04be8/top-rated-hormone-replacement-therapy-orlando/): Top Rated Hormone Replacement Therapy Orlando: explore BioTE® care and hormone goals in East Orlando. Call Svelte Medical Weight Loss Centers today.
 - [Licensed Hormone Replacement Therapy Orlando](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando-b04be8/licensed-hormone-replacement-therapy-orlando/): Licensed Hormone Replacement Therapy Orlando: ask about BioTE® care and your goals in East Orlando. Call Svelte Medical Weight Loss Centers today.
 
+## Newsroom
+- [East Orlando Readers Have New Ways to Learn About Hormone Replacement Therapy](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando-b04be8/news/2026-12-08-east-orlando-readers-have-new-ways-to-learn-about/): Svelte Medical Weight Loss Centers released an HRT guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Hormone Replacement Therapy in Orlando, Florida](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando-b04be8/): Explore physician-guided hormone and weight care at Svelte Medical Weight Loss Centers in Orlando. Call +1407-804-5200.
 - [About Svelte Medical Weight Loss Centers](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando-b04be8/about/): About Svelte Medical Weight Loss Centers, Orlando.
@@ -36,4 +39,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando-b04be8/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/svelte-medical-weight-loss-centers-orlando-b04be8/news/rss.xml)
 - [Main resource site](https://svelte-hormone-care-orlando.localwebsites.chatgpt.site)
